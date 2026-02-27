@@ -1,5 +1,5 @@
 # Circit Session Startup Directive
-**Project: Circit** — [Project description TBD]
+**Project: Circit** — Unified business platform for workflow management, system integrations, and data reporting
 
 ---
 
@@ -47,15 +47,23 @@ Before beginning work, output a summary in this format:
 
 ## Project Context
 
-**Circit** — [Full project description to be added here once defined.]
+**Circit** is a unified business platform that combines workflow management, system integrations, and data reporting in a single web-based application. It serves both internal teams (staff, admins, operators) and external users (clients, customers) and is designed to scale across business sizes and verticals.
+
+The specific MVP scope, feature prioritization, and technology stack are defined during Phase 1.
 
 ### User Types / Roles
 | Role | Description |
 |---|---|
-| TBD | Define roles as the project is scoped |
+| **Internal / Staff** | Employees and administrators who manage workflows, operations, and data inside the organization |
+| **External / Client** | Clients or customers who interact with processes, submit data, or view their own records |
+| **Admin** | Super-user with full configuration and management access |
+| *(Additional roles TBD in Phase 1)* | Define additional roles as feature scope is established |
 
 ### Core Feature Areas
-- TBD — define feature areas during Phase 1 (Architecture & Design)
+- **Workflow & Process Management** — structured tasks, approvals, multi-step processes
+- **System Integrations** — connect and sync data across external tools and platforms
+- **Reporting & Dashboards** — real-time operational visibility and performance metrics
+- *(Additional features TBD in Phase 1)*
 
 ### Technology Stack
 | Layer | Technology |

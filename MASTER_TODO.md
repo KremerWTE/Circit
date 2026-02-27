@@ -1,4 +1,7 @@
 # Circit — Master Todo
+> **Circit:** Unified business platform for workflow management, system integrations, and data reporting.
+> Serves internal teams and external clients. MVP scope, stack, and feature priorities defined in Phase 1.
+
 
 > **Legend:** ✅ Complete | 🔄 In Progress | ⏳ Pending | ❌ Blocked | 🚫 Skipped
 
@@ -101,7 +104,8 @@
 | Date | Decision | Rationale |
 |---|---|---|
 | 2026-02-27 | Repository structure established | Following 3R/LOTV patterns adapted for Circit |
+| 2026-02-27 | Product defined as unified business platform | Workflow management + system integrations + reporting; internal and external users; all business sizes |
 
 ---
 
-*Last updated: 2026-02-27 — Phase 0 complete, Phase 1 pending.*
+*Last updated: 2026-02-27 — Phase 0 complete, product description added, Phase 1 pending.*
